@@ -1,0 +1,2 @@
+# WebAssembly bundle: any line-ending rewrite corrupts it.
+assets/libheif-bundle.js -text
